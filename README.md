@@ -1,6 +1,6 @@
 ## Hi, I'm Kristian 👋
 
-I'm a software engineer from Espoo, Finland. I graduated from [Hive Helsinki](https://www.hive.fi/) (42 network) in 2026, where I learned programming through peer-to-peer, project-based work, mostly in C and C++ on Linux. I also hold a Bachelor of Business Administration in accounting, so I like understanding both how systems are built and why the numbers inside them matter.
+I'm a software engineer from Espoo, Finland. I graduated from [Hive Helsinki](https://www.hive.fi/) (42 curriculum) in 2026, where I learned programming through peer-to-peer, project-based work, mostly in C and C++ on Linux. I also hold a Bachelor of Business Administration in accounting, so I like understanding both how systems are built and why the numbers inside them matter.
 
 I'm currently looking for my first role in software development.
 
